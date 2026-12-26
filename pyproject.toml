@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bankgirot-mod11-check"
+version = "0.1.0"
+description = "Check one saved Swedish bank-account modulus-11 digit string."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["bankgirot", "modulus-11", "check-digit", "sweden", "account-number", "offline"]
+readme = "README.md"
+
+[project.scripts]
+bankgirot-mod11-check = "bankgirot_mod11_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/bankgirot-mod11-check"
+Issues = "https://github.com/bde-labs/bankgirot-mod11-check/issues"
+
+[tool.setuptools]
+packages = ["bankgirot_mod11_check"]
